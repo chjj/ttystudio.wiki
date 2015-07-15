@@ -1,4 +1,4 @@
-Use [otf2bdf](https://www.math.nmsu.edu/~mleisher/Software/otf2bdf/) to convert any OpenType to BDF.
+Use [otf2bdf](https://www.math.nmsu.edu/~mleisher/Software/otf2bdf/) ([mirror](https://github.com/jirutka/otf2bdf)) to convert any OpenType to BDF.
 
 ```
 $ cd fonts
