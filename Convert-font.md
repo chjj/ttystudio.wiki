@@ -1,5 +1,11 @@
 Use [otf2bdf](https://www.math.nmsu.edu/~mleisher/Software/otf2bdf/) to convert any OpenType to BDF.
 
+```
+$ cd fonts
+$ otf2bdf /path/to/myfont.otf > myfont.bdf
+$ make
+```
+
 ## Common issues
 
 ### fonts/make crashes with “Unable to parse font!”
